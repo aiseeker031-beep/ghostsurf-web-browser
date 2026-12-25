@@ -1,0 +1,6 @@
+{
+  "name": "GhostSurf",
+  "description": "Privacy-hardened web browser app with local proxy gateway, anti-fingerprinting shim, profile isolation, and automatic free proxy ranking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
